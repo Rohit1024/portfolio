@@ -62,7 +62,7 @@ export const ICON_MAP: IconMap = {
 }
 
 export const EXTERNAL_CSS = {
-  KATEX: "https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/katex.min.css",
+  KATEX: "https://cdn.jsdelivr.net/npm/katex@0.16.47/dist/katex.min.css",
   DEVICONS:
     "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css",
 } as const

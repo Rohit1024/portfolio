@@ -1,6 +1,6 @@
 import js from "@eslint/js"
 import globals from "globals"
-import tseslint from "typescript-eslint"
+import tseslint from "./tools/astro-diagnostics/eslint.js"
 import { defineConfig, globalIgnores } from "eslint/config"
 
 export default defineConfig([

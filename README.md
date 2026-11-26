@@ -1,6 +1,6 @@
 # Rohit Kharche — Personal Portfolio & Blog
 
-A high-performance, modern, and beautifully designed personal portfolio and blog site built with Astro, React, TypeScript, and Tailwind CSS. 
+A high-performance, modern, and beautifully designed personal portfolio and blog site built with Astro, TypeScript, and Tailwind CSS.
 
 ---
 
@@ -9,15 +9,15 @@ A high-performance, modern, and beautifully designed personal portfolio and blog
 To optimize your repository on GitHub, configure the repository metadata as follows:
 
 * **Repository Description**: 
-  > Personal portfolio and blog website featuring DevOps, Cloud Architecture, GKE, CI/CD, and web engineering. Built with Astro, React, TypeScript, and Tailwind CSS.
+  > Personal portfolio and blog website featuring DevOps, Cloud Architecture, GKE, CI/CD, and web engineering. Built with Astro, TypeScript, and Tailwind CSS.
 * **Topics (Keywords)**: 
-  `astro`, `react`, `typescript`, `tailwindcss`, `portfolio`, `blog`, `gcp`, `gke`, `cloud-build`, `devops`, `cicd`, `firebase-hosting`
+  `astro`, `typescript`, `tailwindcss`, `portfolio`, `blog`, `gcp`, `gke`, `cloud-build`, `devops`, `cicd`, `firebase-hosting`
 
 ---
 
 ## 🚀 Key Features
 
-* **Advanced Markdown & MDX**: Full MDX compilation supporting custom Astro/React components, math equations ($\LaTeX$ via KaTeX), checklists, and responsive layouts.
+* **Advanced Markdown & MDX**: Full MDX compilation supporting custom Astro components, math equations ($\LaTeX$ via KaTeX), checklists, and responsive layouts.
 * **Premium Code Blocks (Expressive Code)**: Custom editor frames featuring file title tabs, interactive code collapsing, syntax highlighting, line focus, and copy-to-clipboard actions.
 * **Interactive Mermaid Diagrams**: Native workflows and flowcharts rendered dynamically using `astro-mermaid`.
 * **Dynamic Tech Icons**: Automatically maps blog and project tags (e.g. `gcp`, `gke`, `react`, `tailwindcss`) to Devicon stylesheet CSS classes to display visual tags.
@@ -28,8 +28,8 @@ To optimize your repository on GitHub, configure the repository metadata as foll
 
 ## 🛠️ Technology Stack
 
-* **Core Framework**: [Astro v5](https://astro.build/) (Static Site Generation)
-* **UI Components**: [React v19](https://react.dev/) & [shadcn/ui](https://ui.shadcn.com/)
+* **Core Framework**: [Astro v7.4](https://astro.build/) (Static Site Generation)
+* **UI Components**: [Starwind UI](https://starwind.dev/)
 * **Styling**: [Tailwind CSS v4](https://tailwindcss.com/) & Vanilla CSS variables
 * **Icons**: [Devicon font-awesome pack](https://devicon.dev/) & [Lucide icons](https://lucide.dev/)
 * **Package Manager / Runtime**: [Bun](https://bun.sh/)
@@ -39,6 +39,8 @@ To optimize your repository on GitHub, configure the repository metadata as foll
 ---
 
 ## 💻 Local Development
+
+Use Node.js 24.19 or newer on the 24.x line and Bun.
 
 ### 1. Install Dependencies
 ```bash
@@ -51,6 +53,9 @@ bun run dev
 ```
 
 ### 3. Run Static Type Checking
+
+The project uses TypeScript 7.0.2. The typecheck script also checks Astro templates with Astro Check. It and the lint script automatically install their TypeScript 6 tooling from a separate lockfile.
+
 ```bash
 bun run typecheck
 ```
