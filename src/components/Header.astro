@@ -4,7 +4,7 @@ import MobileMenu from "@/components/MobileMenu.astro"
 import ThemeToggle from "@/components/ThemeToggle.astro"
 import { NAV_LINKS, SITE } from "@/consts"
 import { Image } from "astro:assets"
-import logo from "../../public/favicon.svg"
+import logo from "../../public/favicon-96x96.png"
 ---
 
 <header transition:persist>
@@ -12,7 +12,14 @@ import logo from "../../public/favicon.svg"
     class="mx-auto flex max-w-3xl items-center justify-between gap-4 px-4 py-3"
   >
     <Link href="/" class="flex shrink-0 items-center justify-center gap-3">
-      <Image src={logo} alt="Logo" class="size-5 rounded-sm sm:size-6" />
+      <Image
+        src={logo}
+        alt="Logo"
+        width={48}
+        height={48}
+        format="webp"
+        class="size-5 rounded-sm sm:size-6"
+      />
       <span class="hidden h-full text-lg font-medium min-[300px]:block"
         >{SITE.title}</span
       >

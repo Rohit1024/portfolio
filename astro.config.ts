@@ -21,7 +21,7 @@ import tailwindcss from "@tailwindcss/vite"
 import { remarkPlugins } from "./plugins"
 
 export default defineConfig({
-  site: "https://rohitkharche.web.app",
+  site: "https://rohitkharche.online",
   image: {
     domains: ["github.com", "avatars.githubusercontent.com"],
   },
